@@ -116,7 +116,7 @@
     "destination": "/blog/trabalho-temporario"
   },
   {
-    "source": "/fgts",
+    "source": "/FGTS",
     "destination": "/blog/fgts"
   },
   {
@@ -361,7 +361,7 @@
   },
   {
     "source": "/aposentadoria-por-tempo-de-contribuicao-requisitos-e-como-calcular",
-    "destination": "/blog/aposentadoria-por-tempo-de-contribuicao-requisitos-e-como-calcular"
+    "destination": "/blog/aposentadoria-por-tempo-de-contribuicao"
   },
   {
     "source": "/diferencas-entre-uniao-estavel-e-casamento",
@@ -513,7 +513,7 @@
   },
   {
     "source": "/o-que-mudou-com-a-reforma-trabalhista-2",
-    "destination": "/blog/o-que-mudou-com-a-reforma-trabalhista-2"
+    "destination": "/blog/o-que-mudou-com-a-reforma-trabalhista"
   },
   {
     "source": "/apoio-funcionarios-com-cancer",
@@ -533,7 +533,7 @@
   },
   {
     "source": "/trabalha-em-condicoes-perigosas-saiba-quais-sao-seus-direitos-e-como-se-proteger",
-    "destination": "/blog/trabalha-em-condicoes-perigosas-saiba-quais-sao-seus-direitos-e-como-se-proteger"
+    "destination": "/blog/adicional-de-periculosidade"
   },
   {
     "source": "/o-que-pode-ser-descontado-do-seu-salario-entenda-os-seus-direitos",
@@ -549,7 +549,7 @@
   },
   {
     "source": "/ergonomia-no-home-office-dicas-para-montar-um-espaco-de-trabalho-saudavel-em-casa",
-    "destination": "/blog/ergonomia-no-home-office-dicas-para-montar-um-espaco-de-trabalho-saudavel-em-casa"
+    "destination": "/blog/home-office"
   },
   {
     "source": "/gerenciamento-eficaz-de-equipes-remotas-como-manter-a-produtividade-e-o-engajamento",
@@ -565,11 +565,11 @@
   },
   {
     "source": "/como-implementar-um-bom-canal-de-denuncias-na-sua-empresa-dicas-importantes",
-    "destination": "/blog/como-implementar-um-bom-canal-de-denuncias-na-sua-empresa-dicas-importantes"
+    "destination": "/blog/assedio-sexual-no-trabalho"
   },
   {
     "source": "/como-promover-um-ambiente-de-trabalho-seguro-e-livre-de-assedio",
-    "destination": "/blog/como-promover-um-ambiente-de-trabalho-seguro-e-livre-de-assedio"
+    "destination": "/blog/assedio-sexual-no-trabalho"
   },
   {
     "source": "/epi-e-legislacao-trabalhista-entenda-as-obrigacoes-legais",
@@ -633,7 +633,7 @@
   },
   {
     "source": "/ferias-e-afastamentos",
-    "destination": "/blog/ferias-e-afastamentos"
+    "destination": "/blog/ferias-do-trabalho"
   },
   {
     "source": "/plr",
@@ -913,7 +913,7 @@
   },
   {
     "source": "/aposentadoria-por-invalidez-direitos-e-processo-de-requerimento",
-    "destination": "/blog/aposentadoria-por-invalidez-direitos-e-processo-de-requerimento"
+    "destination": "/blog/aposentadoria-invalidez"
   },
   {
     "source": "/quais-sao-as-mudancas-da-lei-do-caminhoneiro-em-relacao-a-jornada-de-trabalho",
@@ -1289,7 +1289,7 @@
   },
   {
     "source": "/responsabilidade-civil-da-empresa-em-acidente-de-trabalho",
-    "destination": "/blog/responsabilidade-civil-da-empresa-em-acidente-de-trabalho"
+    "destination": "/blog/acidente-do-trabalho"
   },
   {
     "source": "/contrato-de-freelancer",
@@ -2149,7 +2149,7 @@
   },
   {
     "source": "/direito-trabalhista/aposentadoria-por-tempo-de-contribuicao-requisitos-e-como-calcular",
-    "destination": "/blog/aposentadoria-por-tempo-de-contribuicao-requisitos-e-como-calcular"
+    "destination": "/blog/aposentadoria-por-tempo-de-contribuicao"
   },
   {
     "source": "/direito-trabalhista/diferencas-entre-uniao-estavel-e-casamento",
@@ -2301,7 +2301,7 @@
   },
   {
     "source": "/direito-trabalhista/o-que-mudou-com-a-reforma-trabalhista-2",
-    "destination": "/blog/o-que-mudou-com-a-reforma-trabalhista-2"
+    "destination": "/blog/o-que-mudou-com-a-reforma-trabalhista"
   },
   {
     "source": "/direito-trabalhista/apoio-funcionarios-com-cancer",
@@ -2321,7 +2321,7 @@
   },
   {
     "source": "/direito-trabalhista/trabalha-em-condicoes-perigosas-saiba-quais-sao-seus-direitos-e-como-se-proteger",
-    "destination": "/blog/trabalha-em-condicoes-perigosas-saiba-quais-sao-seus-direitos-e-como-se-proteger"
+    "destination": "/blog/adicional-de-periculosidade"
   },
   {
     "source": "/direito-trabalhista/o-que-pode-ser-descontado-do-seu-salario-entenda-os-seus-direitos",
@@ -2337,7 +2337,7 @@
   },
   {
     "source": "/direito-trabalhista/ergonomia-no-home-office-dicas-para-montar-um-espaco-de-trabalho-saudavel-em-casa",
-    "destination": "/blog/ergonomia-no-home-office-dicas-para-montar-um-espaco-de-trabalho-saudavel-em-casa"
+    "destination": "/blog/home-office"
   },
   {
     "source": "/direito-trabalhista/gerenciamento-eficaz-de-equipes-remotas-como-manter-a-produtividade-e-o-engajamento",
@@ -2353,11 +2353,11 @@
   },
   {
     "source": "/direito-trabalhista/como-implementar-um-bom-canal-de-denuncias-na-sua-empresa-dicas-importantes",
-    "destination": "/blog/como-implementar-um-bom-canal-de-denuncias-na-sua-empresa-dicas-importantes"
+    "destination": "/blog/assedio-sexual-no-trabalho"
   },
   {
     "source": "/direito-trabalhista/como-promover-um-ambiente-de-trabalho-seguro-e-livre-de-assedio",
-    "destination": "/blog/como-promover-um-ambiente-de-trabalho-seguro-e-livre-de-assedio"
+    "destination": "/blog/assedio-sexual-no-trabalho"
   },
   {
     "source": "/direito-trabalhista/epi-e-legislacao-trabalhista-entenda-as-obrigacoes-legais",
@@ -2421,7 +2421,7 @@
   },
   {
     "source": "/direito-trabalhista/ferias-e-afastamentos",
-    "destination": "/blog/ferias-e-afastamentos"
+    "destination": "/blog/ferias-do-trabalho"
   },
   {
     "source": "/direito-trabalhista/plr",
@@ -2701,7 +2701,7 @@
   },
   {
     "source": "/previdenciario/aposentadoria-por-invalidez-direitos-e-processo-de-requerimento",
-    "destination": "/blog/aposentadoria-por-invalidez-direitos-e-processo-de-requerimento"
+    "destination": "/blog/aposentadoria-invalidez"
   },
   {
     "source": "/direito-trabalhista/quais-sao-as-mudancas-da-lei-do-caminhoneiro-em-relacao-a-jornada-de-trabalho",
@@ -3121,7 +3121,7 @@
   },
   {
     "source": "/direito-trabalhista/responsabilidade-civil-da-empresa-em-acidente-de-trabalho",
-    "destination": "/blog/responsabilidade-civil-da-empresa-em-acidente-de-trabalho"
+    "destination": "/blog/acidente-do-trabalho"
   },
   {
     "source": "/direito-trabalhista/contrato-de-freelancer",
@@ -3656,10 +3656,6 @@
     "destination": "/blog/advogado-agronegocio"
   },
   {
-    "source": "/FGTS",
-    "destination": "/blog/fgts"
-  },
-  {
     "source": "/acidente-trajeto-veiculo-empresa",
     "destination": "/blog/acidente-de-trajeto-empresa"
   },
@@ -4066,5 +4062,685 @@
   {
     "source": "/topicos/noticias",
     "destination": "/blog"
+  },
+  {
+    "source": "/blog/ferias-e-afastamentos",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/blog/responsabilidade-civil-da-empresa-em-acidente-de-trabalho",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/blog/trabalha-em-condicoes-perigosas-saiba-quais-sao-seus-direitos-e-como-se-proteger",
+    "destination": "/blog/adicional-de-periculosidade"
+  },
+  {
+    "source": "/blog/aposentadoria-por-invalidez-direitos-e-processo-de-requerimento",
+    "destination": "/blog/aposentadoria-invalidez"
+  },
+  {
+    "source": "/blog/aposentadoria-por-tempo-de-contribuicao-requisitos-e-como-calcular",
+    "destination": "/blog/aposentadoria-por-tempo-de-contribuicao"
+  },
+  {
+    "source": "/blog/como-implementar-um-bom-canal-de-denuncias-na-sua-empresa-dicas-importantes",
+    "destination": "/blog/assedio-sexual-no-trabalho"
+  },
+  {
+    "source": "/blog/como-promover-um-ambiente-de-trabalho-seguro-e-livre-de-assedio",
+    "destination": "/blog/assedio-sexual-no-trabalho"
+  },
+  {
+    "source": "/blog/ergonomia-no-home-office-dicas-para-montar-um-espaco-de-trabalho-saudavel-em-casa",
+    "destination": "/blog/home-office"
+  },
+  {
+    "source": "/o-que-e-rescisao-indireta-do-contrato-de-trabalho",
+    "destination": "/blog/rescisao-indireta"
+  },
+  {
+    "source": "/rescisao-do-contrato-de-trabalho",
+    "destination": "/blog/direitos-na-rescisao-do-contrato-de-trabalho"
+  },
+  {
+    "source": "/o-que-pode-dar-demissao-por-justa-causa",
+    "destination": "/blog/demissao-por-justa-causa"
+  },
+  {
+    "source": "/aposentadoria-rural-regras-e-beneficios",
+    "destination": "/blog/aposentadoria-rural"
+  },
+  {
+    "source": "/como-se-aposentar-sendo-trabalhador-rural",
+    "destination": "/blog/aposentadoria-rural"
+  },
+  {
+    "source": "/atestado-medico-veja-as-regras-para-validade-desse-documento",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/atestado-medico-2",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/demissao-por-justa-causa-quais-motivos-podem-levar-a-esta-decisao",
+    "destination": "/blog/demissao-por-justa-causa"
+  },
+  {
+    "source": "/demissao-por-justa-causa-motivos-e-cuidados-que-o-empregador-deve-ter",
+    "destination": "/blog/demissao-por-justa-causa"
+  },
+  {
+    "source": "/demitido-por-justa-causa",
+    "destination": "/blog/reverter-a-justa-causa"
+  },
+  {
+    "source": "/o-que-fazer-em-caso-de-demissao-erronea-por-justa-causa",
+    "destination": "/blog/reverter-a-justa-causa"
+  },
+  {
+    "source": "/atestado-falso-quais-sao-as-consequencias-legais-e-como-evitar-problemas",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/regras-de-aceitar-o-atestado",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/licenca-maternidade-voce-sabe-quem-tem-direito-e-como-funciona",
+    "destination": "/blog/licenca-maternidade"
+  },
+  {
+    "source": "/maternidade-e-trabalho",
+    "destination": "/blog/licenca-maternidade"
+  },
+  {
+    "source": "/novo-calculo-de-horas-extras",
+    "destination": "/blog/horas-extras"
+  },
+  {
+    "source": "/voce-sabe-como-calcular-corretamente-insalubridade-e-periculosidade",
+    "destination": "/blog/adicional-de-insalubridade"
+  },
+  {
+    "source": "/como-e-feita-a-pericia-de-insalubridade-no-trabalho",
+    "destination": "/blog/adicional-de-insalubridade"
+  },
+  {
+    "source": "/insalubridade-no-trabalho-2",
+    "destination": "/blog/adicional-de-insalubridade"
+  },
+  {
+    "source": "/insalubridade-no-trabalho",
+    "destination": "/blog/adicional-de-insalubridade"
+  },
+  {
+    "source": "/direitos-dos-trabalhadores-insalubres",
+    "destination": "/blog/adicional-de-insalubridade"
+  },
+  {
+    "source": "/ameaca-pode-gerar-justa-causa",
+    "destination": "/blog/demissao-por-justa-causa"
+  },
+  {
+    "source": "/seus-direitos-apos-pedir-demissao",
+    "destination": "/blog/pedi-demissao-direitos-a-receber"
+  },
+  {
+    "source": "/direito-as-ferias",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/principais-aspectos-ferias",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/pagamento-das-ferias",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/reforma-trabalhista-e-ferias-o-que-mudou-e-como-afeta-os-trabalhadores",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/como-calcular-as-ferias",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/planejamento-de-ferias-direitos-do-empregado-e-necessidades-do-empregador",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/antecipacao-de-ferias",
+    "destination": "/blog/ferias-do-trabalho"
+  },
+  {
+    "source": "/substituir-horas-extras-por-banco-de-horas",
+    "destination": "/blog/banco-de-horas"
+  },
+  {
+    "source": "/voce-sabe-como-funciona-o-banco-de-horas",
+    "destination": "/blog/banco-de-horas"
+  },
+  {
+    "source": "/banco-de-horas-vantagens",
+    "destination": "/blog/banco-de-horas"
+  },
+  {
+    "source": "/demissao-durante-o-periodo-de-estabilidade-quais-sao-seus-direitos",
+    "destination": "/blog/estabilidade-no-emprego"
+  },
+  {
+    "source": "/protecao-contra-demissoes-injustas-conheca-seus-direitos-e-como-agir",
+    "destination": "/blog/estabilidade-no-emprego"
+  },
+  {
+    "source": "/casos-em-que-a-demissao-e-proibida",
+    "destination": "/blog/estabilidade-no-emprego"
+  },
+  {
+    "source": "/direito-trabalhista/regras-de-aceitar-o-atestado",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/direito-trabalhista/a-empresa-pode-parcelar-o-acerto",
+    "destination": "/blog/acerto-trabalhista"
+  },
+  {
+    "source": "/demissao-sem-justa-causa-2",
+    "destination": "/blog/demissao-sem-justa-causa"
+  },
+  {
+    "source": "/o-que-devo-receber-quando-sou-demitido",
+    "destination": "/blog/demissao-sem-justa-causa"
+  },
+  {
+    "source": "/quais-direitos-do-trabalhador-quando-demitido",
+    "destination": "/blog/demissao-sem-justa-causa"
+  },
+  {
+    "source": "/direito-trabalhista/como-e-feita-a-pericia-de-insalubridade-no-trabalho",
+    "destination": "/blog/adicional-de-insalubridade"
+  },
+  {
+    "source": "/fgts-nao-esta-sendo-depositado",
+    "destination": "/blog/empresa-nao-deposita-fgts"
+  },
+  {
+    "source": "/atraso-do-salario-pela-empresa",
+    "destination": "/blog/atraso-de-salario"
+  },
+  {
+    "source": "/o-salario-atrasou-entenda-seus-direitos",
+    "destination": "/blog/atraso-de-salario"
+  },
+  {
+    "source": "/atraso-no-pagamento-quais-sao-seus-direitos-e-como-agir",
+    "destination": "/blog/atraso-de-salario"
+  },
+  {
+    "source": "/comprar-um-imovel-em-2025-dicas-essenciais-para-realizar-seu-sonho-com-seguranca-2",
+    "destination": "/blog/comprar-um-imovel-em-2025-dicas-essenciais-para-realizar-seu-sonho-com-seguranca"
+  },
+  {
+    "source": "/acidente-no-trabalho",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/o-que-e-acidente-de-trabalho-e-como-lidar",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/acidentes-de-trabalho-direitos-responsabilidades-e-recursos-legais",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/acidente-de-trabalho-direitos-e-medidas-legais",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/acidente-de-trabalho-responsabilidades-da-empresa-e-dicas-de-prevencao",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/acidente-de-trabalho-como-identificar-a-responsabilidade-e-quem-deve-responder",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/a-responsabilidade-do-empregador-em-acidentes-de-trabalho",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/a-importancia-da-promocao-de-um-ambiente-de-trabalho-livre-de-acidentes",
+    "destination": "/blog/acidente-do-trabalho"
+  },
+  {
+    "source": "/entenda-tudo-sobre-assedio-moral-no-trabalho",
+    "destination": "/blog/assedio-no-trabalho"
+  },
+  {
+    "source": "/assedio-moral-no-trabalho-como-reconhecer-os-sinais-e-tomar-as-medidas-necessarias",
+    "destination": "/blog/assedio-no-trabalho"
+  },
+  {
+    "source": "/como-denunciar-assedio-no-trabalho-canais-de-comunicacao-e-procedimentos-corretos",
+    "destination": "/blog/assedio-no-trabalho"
+  },
+  {
+    "source": "/doencas-ocupacionais-voce-pode-ter-direito-a-afastamento-e-indenizacao",
+    "destination": "/blog/doenca-do-trabalho"
+  },
+  {
+    "source": "/doencas-ocupacionais-quais-sao-as-responsabilidades-da-empresa",
+    "destination": "/blog/doenca-do-trabalho"
+  },
+  {
+    "source": "/doencas-ocupacionais-entenda-suas-responsabilidades-como-funcionario-para-prevenir-e-proteger-sua-saude",
+    "destination": "/blog/doenca-do-trabalho"
+  },
+  {
+    "source": "/fiquei-doente-por-causa-da-empresa-quais-sao-seus-direitos-e-como-proceder",
+    "destination": "/blog/doenca-do-trabalho"
+  },
+  {
+    "source": "/contrato-temporario-como-formalizar-e-evitar-problemas-legais",
+    "destination": "/blog/trabalho-temporario"
+  },
+  {
+    "source": "/como-comprovar-trabalho-nao-registrado",
+    "destination": "/blog/trabalho-sem-carteira-assinada"
+  },
+  {
+    "source": "/trabalhar-com-carteira-assinada-vantagens-e-desvantagens",
+    "destination": "/blog/trabalho-sem-carteira-assinada"
+  },
+  {
+    "source": "/trabalhadores-informais-conheca-seus-direitos-e-formas-de-protecao",
+    "destination": "/blog/trabalho-sem-carteira-assinada"
+  },
+  {
+    "source": "/quando-gravidas-devem-ser-afastadas-do-trabalho",
+    "destination": "/blog/direitos-trabalhistas-da-mulher-gestante"
+  },
+  {
+    "source": "/gravidas-com-contrato-temporario-tem-direito-a-licenca-maternidade",
+    "destination": "/blog/direitos-trabalhistas-da-mulher-gestante"
+  },
+  {
+    "source": "/auxilio-acidente-inss",
+    "destination": "/blog/auxilio-acidente"
+  },
+  {
+    "source": "/beneficios-previdenciarios-ocultos-conheca-o-auxilio-acidente-e-o-bpc-loas",
+    "destination": "/blog/auxilio-acidente"
+  },
+  {
+    "source": "/ferias-coletivas-x-ferias-individuais-entenda-as-diferencas-e-seus-direitos-trabalhistas",
+    "destination": "/blog/ferias-coletivas"
+  },
+  {
+    "source": "/ajuda-de-custo-home-office",
+    "destination": "/blog/beneficios-trabalhistas-no-home-office"
+  },
+  {
+    "source": "/feriado-empregado-home-office",
+    "destination": "/blog/beneficios-trabalhistas-no-home-office"
+  },
+  {
+    "source": "/cipa-em-home-office",
+    "destination": "/blog/acidente-de-trabalho-no-home-office"
+  },
+  {
+    "source": "/aposentadoria-especial-profissoes-e-regras",
+    "destination": "/blog/aposentadoria-especial"
+  },
+  {
+    "source": "/aposentadoria-especial-quem-tem-direito",
+    "destination": "/blog/aposentadoria-especial"
+  },
+  {
+    "source": "/aposentadoria-especial-quem-tem-direitos",
+    "destination": "/blog/aposentadoria-especial"
+  },
+  {
+    "source": "/trabalha-em-condicoes-insalubres-descubra-como-a-aposentadoria-especial-pode-antecipar-seu-beneficio",
+    "destination": "/blog/aposentadoria-especial"
+  },
+  {
+    "source": "/nova-portaria-do-ponto-eletronico",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/controle-de-ponto-no-comercio-como-fazer-da-maneira-correta",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/controle-de-ponto-para-hospitais",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/controle-de-ponto-para-motoristas",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/controle-de-ponto-do-vendedor",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/controle-de-ponto-para-empregados-externos",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/controlar-ponto-da-equipe-de-vendas-externas",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/controle-de-ponto-para-agronegocio",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/como-registrar-corretamente-o-horario-dos-seus-funcionarios",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/trabalho-clt-x-pj-qual-vale-mais-a-pena",
+    "destination": "/blog/contratacao-pj"
+  },
+  {
+    "source": "/pj-gera-vinculo-de-emprego",
+    "destination": "/blog/contratacao-pj"
+  },
+  {
+    "source": "/pejotizacao-apos-a-reforma-trabalhista",
+    "destination": "/blog/contratacao-pj"
+  },
+  {
+    "source": "/a-contratacao-de-funcionarios-pessoa-juridica-pj-e-uma-pratica-comum-em-muitas-empresas-especialmente-em-setores-como-tecnologia-consultoria-e-servicos-no-entanto-e-importante-entender-que-exist",
+    "destination": "/blog/contratacao-pj"
+  },
+  {
+    "source": "/teletrabalho-e-controle-de-horas",
+    "destination": "/blog/horas-extras-no-home-office"
+  },
+  {
+    "source": "/inicio-old-design",
+    "destination": "/"
+  },
+  {
+    "source": "/inicio-old-01",
+    "destination": "/"
+  },
+  {
+    "source": "/conteudos",
+    "destination": "/blog"
+  },
+  {
+    "source": "/nosso-escritorio-old",
+    "destination": "/quem-somos"
+  },
+  {
+    "source": "/criticas-e-sugestoes",
+    "destination": "/contato"
+  },
+  {
+    "source": "/conselho-administrativo-novo-design",
+    "destination": "/quem-somos"
+  },
+  {
+    "source": "/criticas-e-sugestoes-novo-design",
+    "destination": "/contato"
+  },
+  {
+    "source": "/ta-na-midia",
+    "destination": "/blog"
+  },
+  {
+    "source": "/banco-de-talentos",
+    "destination": "/contato"
+  },
+  {
+    "source": "/trabalhe-conosco-novo-design",
+    "destination": "/contato"
+  },
+  {
+    "source": "/home-nova",
+    "destination": "/"
+  },
+  {
+    "source": "/servicos-pessoas-cloned-203",
+    "destination": "/areas-de-atuacao"
+  },
+  {
+    "source": "/venda-de-ferias",
+    "destination": "/blog/vender-ferias"
+  },
+  {
+    "source": "/ferias-e-rescisao-de-contrato-o-que-o-trabalhador-precisa-saber",
+    "destination": "/blog/ferias-indenizadas"
+  },
+  {
+    "source": "/regras-do-trabalho-hibrido",
+    "destination": "/blog/trabalho-hibrido"
+  },
+  {
+    "source": "/nosso-escritorio-2",
+    "destination": "/quem-somos"
+  },
+  {
+    "source": "/direito-trabalhista/o-salario-atrasou-entenda-seus-direitos",
+    "destination": "/blog/atraso-de-salario"
+  },
+  {
+    "source": "/direito-trabalhista/insalubridade-no-trabalho",
+    "destination": "/blog/adicional-de-insalubridade"
+  },
+  {
+    "source": "/direito-trabalhista/como-registrar-corretamente-o-horario-dos-seus-funcionarios",
+    "destination": "/blog/ponto-eletronico"
+  },
+  {
+    "source": "/https:/nicoliadvogados.adv.br",
+    "destination": "/"
+  },
+  {
+    "source": "/empresas-sao-obrigadas-a-aceitar-o-pedido-de-acordo-do-funcionario",
+    "destination": "/blog/demissao-por-acordo-trabalhista"
+  },
+  {
+    "source": "/como-solicitar-seguro-desemprego",
+    "destination": "/blog/seguro-desemprego"
+  },
+  {
+    "source": "/como-funciona-o-seguro-desemprego",
+    "destination": "/blog/seguro-desemprego"
+  },
+  {
+    "source": "/seguro-desemprego-2",
+    "destination": "/blog/seguro-desemprego"
+  },
+  {
+    "source": "/seguro-desemprego-com-6-meses-de-trabalho-quantas-parcelas-voce-tem-direito",
+    "destination": "/blog/seguro-desemprego"
+  },
+  {
+    "source": "/conheca-5-vantagens-do-contrato-temporario",
+    "destination": "/blog/trabalho-temporario"
+  },
+  {
+    "source": "/contratos-temporarios-de-natal-direitos-beneficios-e-o-que-voce-precisa-saber",
+    "destination": "/blog/trabalho-temporario"
+  },
+  {
+    "source": "/contratos-temporarios-o-que-saber-no-momento-do-encerramento",
+    "destination": "/blog/trabalho-temporario"
+  },
+  {
+    "source": "/trabalho-intermitente-e-contrato-temporario-descubra-as-diferencas-e-seus-direitos",
+    "destination": "/blog/trabalho-temporario"
+  },
+  {
+    "source": "/fgts-2",
+    "destination": "/blog/fgts"
+  },
+  {
+    "source": "/mudancas-saque-aniversario-fgts",
+    "destination": "/blog/fgts"
+  },
+  {
+    "source": "/acidente-em-transporte-da-empresa",
+    "destination": "/blog/acidente-de-trajeto-empresa"
+  },
+  {
+    "source": "/licenca-paternidade-2",
+    "destination": "/blog/licenca-paternidade"
+  },
+  {
+    "source": "/13-salario-pode-ser-parcelado",
+    "destination": "/blog/13-salario"
+  },
+  {
+    "source": "/13o-salario-2",
+    "destination": "/blog/13-salario"
+  },
+  {
+    "source": "/quem-esta-afastado-do-trabalho-recebe-o-13o-salario-entenda-seus-direitos",
+    "destination": "/blog/13-salario"
+  },
+  {
+    "source": "/atraso-no-13o-salario-quais-sao-seus-direitos-e-como-agir",
+    "destination": "/blog/13-salario"
+  },
+  {
+    "source": "/entendendo-os-tipos-de-aposentadoria-do-inss",
+    "destination": "/blog/tipos-de-aposentadoria-do-inss"
+  },
+  {
+    "source": "/sofreu-um-acidente-no-caminho-para-o-trabalho-saiba-de-quem-e-a-culpa-e-quais-sao-os-seus-direitos",
+    "destination": "/blog/acidente-de-trajeto-empresa"
+  },
+  {
+    "source": "/a-empresa-pode-parcelar-o-acerto",
+    "destination": "/blog/acerto-trabalhista"
+  },
+  {
+    "source": "/qual-e-o-prazo-para-receber-o-acerto-trabalhista",
+    "destination": "/blog/acerto-trabalhista"
+  },
+  {
+    "source": "/o-que-voce-precisa-saber-sobre-a-rescisao-contratual",
+    "destination": "/blog/acerto-trabalhista"
+  },
+  {
+    "source": "/parcelamento-de-rescisao-trabalhista-por-que-essa-pratica-e-ilegal",
+    "destination": "/blog/acerto-trabalhista"
+  },
+  {
+    "source": "/proteja-se-do-assedio-sexual-no-trabalho-conheca-seus-direitos-e-acoes-de-defesa",
+    "destination": "/blog/assedio-sexual-no-trabalho"
+  },
+  {
+    "source": "/direito-trabalhista/fgts-2",
+    "destination": "/blog/fgts"
+  },
+  {
+    "source": "/admissao-demissao",
+    "destination": "/blog/documentos-na-admissao-ou-demissao"
+  },
+  {
+    "source": "/veja-os-direitos-garantidos-pela-clt-para-quem-trabalha-no-feriado",
+    "destination": "/blog/trabalhar-no-feriado"
+  },
+  {
+    "source": "/trabalhar-em-feriados-descubra-seus-direitos-e-como-garantir-o-pagamento-correto",
+    "destination": "/blog/trabalhar-no-feriado"
+  },
+  {
+    "source": "/licenca-medica-seus-direitos-e-beneficios-durante-o-periodo-de-afastamento",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/questoes-medicas-como-tratar-no-trabalho",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/empregado-informar-sobre-doencas",
+    "destination": "/blog/atestado-medico"
+  },
+  {
+    "source": "/reforma-trabalhista-verbas-remuneratorias-indenizatorias",
+    "destination": "/blog/verbas-remuneratorias-indenizatorias"
+  },
+  {
+    "source": "/salario-e-remuneraca0",
+    "destination": "/blog/verbas-remuneratorias-indenizatorias"
+  },
+  {
+    "source": "/natureza-indenizatoria-entenda-o-que-sao-e-como-funcionam-essas-verbas-no-seu-contrato-de-trabalho",
+    "destination": "/blog/verbas-remuneratorias-indenizatorias"
+  },
+  {
+    "source": "/verbas-indenizatorias-exemplos-praticos-e-como-calcular-de-forma-correta",
+    "destination": "/blog/verbas-remuneratorias-indenizatorias"
+  },
+  {
+    "source": "/impacto-das-verbas-indenizatorias-no-fgts-e-inss-o-que-voce-precisa-saber",
+    "destination": "/blog/verbas-remuneratorias-indenizatorias"
+  },
+  {
+    "source": "/pensao-por-morte-como-funciona-e-quem-pode-receber",
+    "destination": "/blog/pensao-por-morte"
+  },
+  {
+    "source": "/como-lidar-com-a-saude-mental-no-trabalho-estrategias-para-empresas-e-funcionarios",
+    "destination": "/blog/saude-mental-no-trabalho"
+  },
+  {
+    "source": "/terceirizacao-o-que-voce-precisa-saber-para-evitar-problemas",
+    "destination": "/blog/direitos-na-terceirizacao-do-trabalho"
+  },
+  {
+    "source": "/7-de-abril-dia-mundial-da-saude-saude-e-direito-nao-privilegio",
+    "destination": "/blog/dia-mundial-da-saude"
+  },
+  {
+    "source": "/como-as-empresas-podem-apoiar-funcionarios-em-tratamento-contra-o-cancer",
+    "destination": "/blog/apoio-funcionarios-com-cancer"
+  },
+  {
+    "source": "/apoio-a-funcionarios-com-cancer",
+    "destination": "/blog/apoio-funcionarios-com-cancer"
+  },
+  {
+    "source": "/doencas-graves-e-seus-direitos-o-que-todo-trabalhador-precisa-saber",
+    "destination": "/blog/doencas-graves-e-seus-direitos"
+  },
+  {
+    "source": "/responsabilidade-civil-em-erros-medicos-caminhos-para-a-indenizacao",
+    "destination": "/blog/responsabilidade-civil-em-erros-medicos"
+  },
+  {
+    "source": "/podem-descontar-a-pensao-alimenticia-do-meu-salario",
+    "destination": "/blog/desconto-de-pensao-alimenticia-no-salario"
+  },
+  {
+    "source": "/desconto-de-pensao-em-folha-de-pagamento",
+    "destination": "/blog/desconto-de-pensao-alimenticia-no-salario"
+  },
+  {
+    "source": "/como-funciona-holding-familiar",
+    "destination": "/blog/holding-familiar"
+  },
+  {
+    "source": "/advogado-do-agronegocio-como-encontrar-o-melhor",
+    "destination": "/blog/advogado-agronegocio"
+  },
+  {
+    "source": "/blog/o-que-mudou-com-a-reforma-trabalhista-2",
+    "destination": "/blog/o-que-mudou-com-a-reforma-trabalhista"
+  },
+  {
+    "source": "/direito-trabalhista/cipa-em-home-office",
+    "destination": "/blog/acidente-de-trabalho-no-home-office"
   }
 ]
