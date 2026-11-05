@@ -4,8 +4,16 @@ import { useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { LogOut } from "lucide-react";
 import { sairDoPainel } from "@/app/(painel)/dashboard/actions";
+import { sairDoBlog } from "@/app/(painel)/admin/blog/actions";
+import type { Escopo } from "@/lib/painel/auth";
 
-export function BotaoSair() {
+const SAIR: Record<Escopo, () => Promise<void>> = { painel: sairDoPainel, blog: sairDoBlog };
+
+interface BotaoSairProps {
+  escopo?: Escopo;
+}
+
+export function BotaoSair({ escopo = "painel" }: BotaoSairProps) {
   const router = useRouter();
   const [isSaindo, startTransition] = useTransition();
   return (
@@ -14,7 +22,7 @@ export function BotaoSair() {
       disabled={isSaindo}
       onClick={() =>
         startTransition(async () => {
-          await sairDoPainel();
+          await SAIR[escopo]();
           router.refresh();
         })
       }

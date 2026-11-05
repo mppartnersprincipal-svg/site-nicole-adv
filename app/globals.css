@@ -398,8 +398,28 @@
     max-width: var(--container-texto);
     color: var(--cor-grafite);
   }
-  .prosa > * + * {
+  .prosa > * + *,
+  .prosa .corpo-painel > * + *,
+  .prosa .tiptap > * + * {
     margin-top: 1.15em;
+  }
+  /* Editor do painel do blog (TipTap): texto de ajuda quando vazio */
+  .tiptap p.is-editor-empty:first-child::before {
+    content: attr(data-placeholder);
+    float: left;
+    height: 0;
+    color: var(--cor-cinza);
+    pointer-events: none;
+  }
+  .tiptap img.ProseMirror-selectednode {
+    outline: 3px solid var(--cor-champanhe-400);
+  }
+  /* Vídeo do YouTube inserido pelo painel do blog */
+  .prosa iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
   }
   .prosa h2 {
     font-size: var(--text-h3);

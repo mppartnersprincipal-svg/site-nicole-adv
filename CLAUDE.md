@@ -58,7 +58,7 @@ lib/
   blog.ts         leitura do MDX ("use cache")
   tracking.ts  attribution-core.ts  whatsapp.ts
   painel/         dashboard: auth, período, GA4 Data API, Google Ads API, formatação
-content/blog/     *.mdx + _redirects.json (1.017 URLs antigas → novas)
+content/blog/     *.mdx + _redirects.json (1.186 URLs antigas → novas)
 proxy.ts          redirects 301 do site antigo (Map O(1))
 gtm/              container GTM gerado + TRACKING.md
 docs/             DESIGN-SYSTEM.md, DASHBOARD.md, briefing.txt, redirects-mapeamento.md
@@ -105,6 +105,14 @@ Porte do painel da Sólida: coleta própria anônima (Supabase, tabelas `nicoli_
 - Banco: `supabase/migrations/0001_nicoli_analytics.sql` (só `service_role`; testada em PGlite).
 - Variáveis só de servidor: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `DASHBOARD_PASSWORD`, `DASHBOARD_SECRET`, `GA4_PROPERTY_ID`, `GOOGLE_SERVICE_ACCOUNT_JSON`, `GOOGLE_ADS_*`.
 - Página nova do site vai em `app/(site)/`, senão fica sem header/rodapé/GTM.
+
+## Painel do blog (`/admin/blog`)
+
+O escritório publica e edita artigos. Ver `docs/BLOG-ADMIN.md`.
+- Login por senha única `BLOG_PASSWORD` (escopo `blog` em `lib/painel/auth.ts`). **Não** usar Supabase Auth: o projeto é compartilhado com a Sólida, cuja RLS libera qualquer usuário autenticado.
+- Artigos do painel em `nicoli_blog_posts` (service role) e imagens no bucket `nicoli-blog`. A linha publicada vence o MDX de mesmo slug; a linha `oculto` tira o artigo do ar.
+- Cache: tag `blog`. Rota nova que use `getPosts`/`getPost` precisa entrar em `outputFileTracingIncludes` no `next.config.ts`.
+- Redirects: `content/blog/_redirects.json` (1.186 regras, já com as 179 do relatório de SEO da Conexo de 31/10/2026). Post consolidado = `draft: true` no MDX + 301 no JSON.
 
 ---
 

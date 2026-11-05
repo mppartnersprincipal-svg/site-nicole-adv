@@ -10,6 +10,7 @@ import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { FotoHero } from "@/components/shared/FotoHero";
 import { FOTO_PAGINA } from "@/lib/fotos-site";
 import { getPost, getPosts } from "@/lib/blog";
+import { sanitizarHtml } from "@/lib/blog-html";
 import { AREAS_NAV, rotaArea } from "@/lib/nav";
 import { grafo, schemaArtigo } from "@/lib/schema";
 import { metaPagina } from "@/lib/seo";
@@ -90,7 +91,12 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
 
         <div className="container-site mt-16 grid gap-16 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="prosa min-w-0 text-[1.075rem] leading-[1.8] [&_table]:block [&_table]:overflow-x-auto">
-            <MDXRemote source={post.conteudo} components={COMPONENTES_MDX} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
+            {post.formato === "mdx" ? (
+              <MDXRemote source={post.conteudo} components={COMPONENTES_MDX} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
+            ) : (
+              // Artigo do painel do blog: HTML do editor, sanitizado (allowlist) ao salvar e de novo aqui
+              <div className="corpo-painel" dangerouslySetInnerHTML={{ __html: sanitizarHtml(post.html) }} />
+            )}
             <p className="!mt-14 border-t border-pedra pt-6 text-[0.85rem] text-cinza">
               Este artigo tem caráter informativo e não substitui a análise individual do seu caso por um advogado.
             </p>

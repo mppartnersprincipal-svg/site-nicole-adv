@@ -4,8 +4,18 @@ import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { Loader2, Lock } from "lucide-react";
 
-/** Login por senha única (POST /api/painel/login → cookie httpOnly); depois recarrega o painel no servidor. */
-export function LoginPainel() {
+const TEXTOS = {
+  painel: { endpoint: "/api/painel/login", titulo: "Painel de resultados", subtitulo: "Visitas, contatos, Google Ads e GA4 do site." },
+  blog: { endpoint: "/api/blog/login", titulo: "Blog do escritório", subtitulo: "Publique e atualize os artigos do site." },
+} as const;
+
+interface LoginPainelProps {
+  escopo?: keyof typeof TEXTOS;
+}
+
+/** Login por senha única (POST /api/{painel|blog}/login → cookie httpOnly); depois recarrega a página no servidor. */
+export function LoginPainel({ escopo = "painel" }: LoginPainelProps) {
+  const { endpoint, titulo, subtitulo } = TEXTOS[escopo];
   const router = useRouter();
   const [senha, setSenha] = useState("");
   const [erro, setErro] = useState<string | null>(null);
@@ -16,7 +26,7 @@ export function LoginPainel() {
     setIsEnviando(true);
     setErro(null);
     try {
-      const resposta = await fetch("/api/painel/login", {
+      const resposta = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ password: senha }),
@@ -40,8 +50,8 @@ export function LoginPainel() {
         <span className="inline-flex size-10 items-center justify-center rounded-full bg-brand-tint text-brand-action">
           <Lock aria-hidden className="size-4" />
         </span>
-        <h1 className="mt-5 font-sans text-2xl font-bold text-ink">Painel de resultados</h1>
-        <p className="mt-1 text-sm text-ink-muted">Visitas, contatos, Google Ads e GA4 do site.</p>
+        <h1 className="mt-5 font-sans text-2xl font-bold text-ink">{titulo}</h1>
+        <p className="mt-1 text-sm text-ink-muted">{subtitulo}</p>
         <label htmlFor="senha" className="mt-6 block text-sm font-semibold text-ink">
           Senha
         </label>
