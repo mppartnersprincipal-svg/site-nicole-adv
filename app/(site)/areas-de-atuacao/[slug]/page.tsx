@@ -155,7 +155,7 @@ export default async function AreaPage({ params }: PageProps<"/areas-de-atuacao/
         <div className="container-site">
           <SectionHeading
             eyebrow="O que fazemos"
-            titulo={`Serviços em ${area.nomeCurto}`}
+            titulo={area.servicosTitulo ?? `Serviços em ${area.nomeCurto}`}
             id="servicos-titulo"
             tom="escuro"
            efeito="letras" />

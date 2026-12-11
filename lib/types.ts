@@ -53,6 +53,8 @@ export interface AreaAtuacao {
   resumo: string;
   situacoes: Situacao[];
   servicos: Servico[];
+  /** Título (H2) da seção de serviços, quando o escritório definiu. Padrão: "Serviços em {nomeCurto}". */
+  servicosTitulo?: string;
   metodo: EtapaMetodo[];
   /** Por que a Nicoli nessa área (3 itens curtos). */
   diferenciais: Servico[];

@@ -7,9 +7,10 @@ export const area: AreaAtuacao = {
   publico: "empresas",
   icone: "trabalho-empresa",
   seo: {
-    title: "Advogado Trabalhista para Empresas em Goiânia | Nicoli",
+    // Title, description, H1, textos, serviços, FAQ e CTA: documento do escritório (04/12/2026)
+    title: "Advogado Trabalhista para Empresas em Goiânia | Nicoli Advogados",
     description:
-      "Advocacia trabalhista para empresas em Goiânia: prevenção de passivo, jornada, dispensas e defesa em reclamações. Liderança de mestre em Direito do Trabalho.",
+      "Defesa patronal, prevenção de passivo e consultoria trabalhista para empresas de Goiânia e de todo o Brasil. Mais de 23 anos de atuação. Fale com o núcleo empresarial.",
     keywords: [
       "advogado trabalhista para empresas goiânia",
       "advogado trabalhista empresarial goiânia",
@@ -23,13 +24,13 @@ export const area: AreaAtuacao = {
   },
   hero: {
     eyebrow: "Trabalhista Empresarial · Defesa do empregador",
-    titulo: "Advocacia trabalhista para empresas em Goiânia",
+    titulo: "Advocacia trabalhista para empresas",
     subtitulo:
-      "Prevenção de passivo, orientação ao RH e defesa técnica em reclamações e fiscalizações. Peças com liberação final do sócio-fundador, mestre em Direito do Trabalho, com mais de 23 anos de advocacia trabalhista.",
+      "A Nicoli Sociedade de Advogados atende empresas na área trabalhista há mais de 23 anos, a partir de Goiânia e em todo o Brasil. O trabalho começa antes do processo: revisamos contratos, jornadas, escalas, políticas internas e rotinas de departamento pessoal para reduzir o risco de ações trabalhistas e de autuações.",
     cta: "Falar com um especialista",
   },
   resumo:
-    "Na Nicoli Sociedade de Advogados, a advocacia trabalhista empresarial atende empregadores com auditoria trabalhista preventiva, elaboração de contratos de trabalho, regulamentos e políticas internas, jornada, escalas e banco de horas, terceirização e contratação de PJ, orientação em dispensas, procedimentos disciplinares, defesa em reclamações trabalhistas e fiscalizações, negociação de acordos e relações de trabalho no meio rural. Sede em Goiânia e atuação em todo o Brasil.",
+    "Quando a ação já existe, conduzimos a defesa do início ao fim: análise do pedido, levantamento de provas com a empresa, preparação de prepostos e testemunhas, audiências, recursos e execução. Cada cliente recebe relatórios periódicos com o andamento e a estimativa de risco de cada processo.",
   situacoes: [
     { titulo: "Ao contratar" },
     { titulo: "Ao mudar jornada ou escala" },
@@ -37,16 +38,14 @@ export const area: AreaAtuacao = {
     { titulo: "Ao receber reclamação trabalhista ou fiscalização" },
     { titulo: "Para reduzir o passivo trabalhista" },
   ],
+  servicosTitulo: "O que fazemos para a sua empresa",
   servicos: [
-    { titulo: "Auditoria trabalhista preventiva" },
-    { titulo: "Elaboração de contratos de trabalho, regulamentos e políticas internas" },
-    { titulo: "Jornada, escalas e banco de horas" },
-    { titulo: "Terceirização e contratação de PJ" },
-    { titulo: "Orientação em dispensas, inclusive por justa causa" },
-    { titulo: "Procedimentos disciplinares" },
-    { titulo: "Defesa em reclamações trabalhistas e fiscalizações" },
-    { titulo: "Negociação de acordos" },
-    { titulo: "Relações de trabalho no meio rural" },
+    { titulo: "Defesa em reclamações trabalhistas, em todas as instâncias" },
+    { titulo: "Auditoria preventiva de passivo trabalhista e due diligence em compra e venda de empresas" },
+    { titulo: "Adequação de jornadas e escalas ao fim da escala 6x1 (Emenda Constitucional 141/2026)" },
+    { titulo: "Negociação de acordos e convenções coletivas com sindicatos" },
+    { titulo: "Orientação em dispensas, justa causa, afastamentos e medidas disciplinares" },
+    { titulo: "Atendimento a fiscalizações do Ministério do Trabalho e ao Ministério Público do Trabalho" },
   ],
   metodo: [
     { titulo: "Diagnóstico da operação e dos documentos trabalhistas" },
@@ -74,13 +73,26 @@ export const area: AreaAtuacao = {
       descricao: "Coordenado por Lucas Resende Telles.",
     },
   ],
-  faq: [],
+  faq: [
+    {
+      pergunta: "Vocês atendem empresas fora de Goiânia?",
+      resposta: "Sim. A sede fica em Goiânia e o atendimento é presencial ou on-line, com atuação em processos de todo o país.",
+    },
+    {
+      pergunta: "Atendem também pequenas empresas?",
+      resposta: "Sim. O atendimento vai do pequeno comércio a grupos empresariais, com formato e honorários ajustados a cada caso.",
+    },
+    {
+      pergunta: "Como começa o atendimento?",
+      resposta: "Com uma reunião para entender a empresa e os riscos atuais. Depois apresentamos uma proposta por escrito.",
+    },
+  ],
   responsaveis: ["luis-gustavo-nicoli", "lucas-resende-telles"],
   relacionadas: ["direito-empresarial", "agronegocio", "contencioso-estrategico"],
   mensagemWhatsapp:
     "Olá! Vim pelo site e gostaria de falar com um especialista em Direito Trabalhista para empresas.",
   ctaFinal: {
-    titulo: "Proteja sua empresa antes que o problema chegue à Justiça",
-    texto: "Fale com o Núcleo Trabalhista Empregador e agende uma reunião.",
+    titulo: "Agende uma reunião com o núcleo trabalhista empresarial",
+    texto: "WhatsApp (62) 99570-0037.",
   },
 };
