@@ -21,6 +21,9 @@ export async function generateMetadata({ params }: PageProps<"/quem-somos/[slug]
   const { slug } = await params;
   const m = getMembro(slug);
   if (!m) return {};
+  if (m.seo) {
+    return metaPagina({ title: m.seo.title, tituloAbsoluto: true, description: m.seo.description, path: `/quem-somos/${m.slug}`, imagem: m.foto });
+  }
   return metaPagina({
     title: `${m.nome}${m.oab ? ` (${m.oab})` : ""}`,
     description: `${m.nome}, ${m.cargo.toLowerCase()} da Nicoli Sociedade de Advogados em Goiânia. ${m.nucleo ?? ""}`.trim().replace(/^([\s\S]{0,155})\s[\s\S]*$/, "$1"),
@@ -60,6 +63,21 @@ export default async function MembroPage({ params }: PageProps<"/quem-somos/[slu
               {m.oab && <p className="mt-3 text-[0.95rem] tracking-wide text-cinza">{m.oab}</p>}
               {m.nucleo && <p className="mt-8 font-display text-[1.5rem] leading-snug text-grafite">{m.nucleo}</p>}
               <p className="mt-6 max-w-2xl text-lead text-cinza">{m.bio}</p>
+              {m.bioExtra?.map((p) => (
+                <p key={p} className="mt-4 max-w-2xl text-lead text-cinza">
+                  {p}
+                </p>
+              ))}
+              {m.formacao && m.formacao.length > 0 && (
+                <>
+                  <h2 className="eyebrow mb-4 mt-12 text-champanhe-700">Formação e trajetória</h2>
+                  <ul className="max-w-2xl list-disc space-y-2 pl-5 text-grafite marker:text-champanhe-500">
+                    {m.formacao.map((f) => (
+                      <li key={f}>{f}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
               {m.redes && m.redes.length > 0 && (
                 <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[0.95rem]">
                   {m.redes.map((r) => (
@@ -88,6 +106,16 @@ export default async function MembroPage({ params }: PageProps<"/quem-somos/[slu
                     ))}
                   </ul>
                 </>
+              )}
+              {m.leituras && m.leituras.length > 0 && (
+                <p className="mt-10 text-[0.95rem] text-cinza">
+                  Leia:{" "}
+                  {m.leituras.map((l) => (
+                    <Link key={l.href} href={l.href} className="text-bordo-700 underline underline-offset-4">
+                      {l.titulo}
+                    </Link>
+                  ))}
+                </p>
               )}
             </div>
           </div>

@@ -11,7 +11,24 @@ export const EQUIPE: MembroEquipe[] = [
     cargo: "Sócio-fundador e CEO",
     nucleo: "Trabalhista Empresarial, com atuação na gestão estratégica de todas as áreas do escritório",
     areas: ["trabalhista-empresarial"],
-    bio: "Sócio-fundador e CEO da Nicoli Sociedade de Advogados, com mais de 23 anos de advocacia trabalhista. Mestre em Direito do Trabalho pelo Centro Universitário do Distrito Federal, especialista em Direito e Processo do Trabalho pela Faculdade Anhanguera e Conselheiro Consultivo certificado pela Board Academy. Empresário no agronegócio, na construção civil e no mercado imobiliário, une a técnica jurídica à visão de quem empreende.",
+    // Texto do documento do escritório (04/12/2026); formação atual mantida + graduação PUC Goiás (confirmado pelo Pedro em 11/12/2026)
+    bio: "Advogado, Sócio Fundador e CEO da Nicoli Sociedade de Advogados (OAB/GO 22.300). Atua na advocacia trabalhista há mais de 23 anos e dirige um escritório full service com cerca de 30 profissionais em Goiânia.",
+    bioExtra: [
+      "Nascido em Orizona, no interior de Goiás, é também empresário e produtor rural. Essa tripla atuação, como advogado, empresário e agropecuarista, orienta a forma como o escritório atende quem emprega e produz.",
+    ],
+    formacao: [
+      "Graduação em Direito pela Pontifícia Universidade Católica de Goiás.",
+      "Mestre em Direito do Trabalho pelo Centro Universitário do Distrito Federal.",
+      "Especialista em Direito e Processo do Trabalho pela Faculdade Anhanguera.",
+      "Ex-conselheiro da Ordem dos Advogados do Brasil, Seção Goiás.",
+      "Conselheiro consultivo certificado pela Board Academy.",
+      "Palestrante sobre o fim da escala 6x1 para sindicatos rurais, cooperativas e empresas.",
+    ],
+    leituras: [{ titulo: "Escala 5x2 no campo: o que muda para o produtor rural", href: "/blog/escala-5x2-produtor-rural" }],
+    seo: {
+      title: "Luís Gustavo Nicoli | Advogado, Sócio Fundador e CEO da Nicoli Advogados",
+      description: "Advogado trabalhista há mais de 23 anos, mestre em Direito, ex-conselheiro da OAB/GO, empresário e produtor rural em Goiás.",
+    },
     foto: foto("luis-gustavo-nicoli"),
     grupo: "socios",
     redes: [

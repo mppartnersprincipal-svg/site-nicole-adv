@@ -80,6 +80,14 @@ export interface MembroEquipe {
   grupo: "socios" | "coordenadores" | "conselho";
   /** Perfis pessoais (rótulo visível + URL https). Viram links no perfil e sameAs no schema Person. */
   redes?: { rotulo: string; url: string }[];
+  /** Parágrafos depois da bio, só na página do perfil. */
+  bioExtra?: string[];
+  /** Formação e trajetória em lista (página do perfil). */
+  formacao?: string[];
+  /** Artigos e páginas indicados no fim do perfil. */
+  leituras?: { titulo: string; href: string }[];
+  /** Title e description para o Google, quando o escritório definiu. O title já inclui a marca. */
+  seo?: { title: string; description: string };
 }
 
 export interface Avaliacao {
