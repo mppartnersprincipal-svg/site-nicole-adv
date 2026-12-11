@@ -53,6 +53,8 @@ const nextConfig: NextConfig = {
       { source: "/equipe", destination: "/quem-somos#socios", permanent: true },
       // Sitemap do WordPress antigo (Yoast), que pode estar cadastrado no Search Console
       { source: "/sitemap_index.xml", destination: "/sitemap.xml", permanent: true },
+      // Endereço do documento de SEO do escritório (04/12/2026); os artigos do site ficam em /blog
+      { source: "/artigos/escala-5x2-produtor-rural", destination: "/blog/escala-5x2-produtor-rural", permanent: true },
     ];
   },
   async headers() {

@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import type { AnchorHTMLAttributes, ImgHTMLAttributes } from "react";
+import { CtaWhatsAppArtigo } from "@/components/blog/CtaWhatsAppArtigo";
+import { InstagramVideo } from "@/components/blog/InstagramVideo";
 import { LeadForm } from "@/components/lead/LeadForm";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
@@ -26,8 +28,9 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const post = await getPost(slug);
   if (!post) return {};
   return metaPagina({
-    title: post.title,
-    tituloAbsoluto: post.title.length > 42,
+    // tituloSeo (frontmatter) já vem com o sufixo da marca, definido pelo escritório
+    title: post.tituloSeo ?? post.title,
+    tituloAbsoluto: Boolean(post.tituloSeo) || post.title.length > 42,
     description: post.description,
     path: `/blog/${post.slug}`,
     tipo: "article",
@@ -37,6 +40,8 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
 }
 
 const COMPONENTES_MDX = {
+  InstagramVideo,
+  CtaWhatsAppArtigo,
   a: ({ href = "", ...props }: AnchorHTMLAttributes<HTMLAnchorElement>) =>
     href.startsWith("/") ? (
       <Link href={href} {...props} />

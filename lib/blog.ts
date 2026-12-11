@@ -21,6 +21,8 @@ export const TAG_BLOG = "blog";
 export interface PostMeta {
   slug: string;
   title: string;
+  /** Título para o Google (title tag), quando diferente do H1. Já inclui o sufixo da marca. */
+  tituloSeo?: string;
   description: string;
   date: string;
   updated?: string;
@@ -57,6 +59,7 @@ async function lerPost(arquivo: string): Promise<PostMdx | null> {
   return {
     slug: arquivo.replace(/\.mdx$/, ""),
     title: String(data.title),
+    tituloSeo: data.tituloSeo ? String(data.tituloSeo) : undefined,
     description: String(data.description ?? ""),
     date: normalizarData(data.date),
     updated: data.updated ? normalizarData(data.updated) : undefined,
@@ -105,6 +108,7 @@ function metaDaLinha(l: LinhaBlog, mdx?: PostMeta): PostMeta {
     area: l.area ?? undefined,
     // As áreas extras continuam vindo do MDX original (o painel não edita esse campo)
     areasExtras: mdx?.areasExtras,
+    tituloSeo: mdx?.tituloSeo,
     cover: l.cover ?? undefined,
     coverAlt: l.cover_alt ?? undefined,
     minutos: tempoLeitura(textoDoHtml(l.conteudo_html)),
