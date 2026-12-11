@@ -14,6 +14,10 @@ export const EQUIPE: MembroEquipe[] = [
     bio: "Sócio-fundador e CEO da Nicoli Sociedade de Advogados, com mais de 23 anos de advocacia trabalhista. Mestre em Direito do Trabalho pelo Centro Universitário do Distrito Federal, especialista em Direito e Processo do Trabalho pela Faculdade Anhanguera e Conselheiro Consultivo certificado pela Board Academy. Empresário no agronegócio, na construção civil e no mercado imobiliário, une a técnica jurídica à visão de quem empreende.",
     foto: foto("luis-gustavo-nicoli"),
     grupo: "socios",
+    redes: [
+      { rotulo: "LinkedIn", url: "https://br.linkedin.com/in/luisnicoli" },
+      { rotulo: "Instagram @luis.nicoli", url: "https://www.instagram.com/luis.nicoli/" },
+    ],
   },
   {
     slug: "lucas-resende-telles",

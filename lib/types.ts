@@ -78,6 +78,8 @@ export interface MembroEquipe {
   bio: string;
   foto: string;
   grupo: "socios" | "coordenadores" | "conselho";
+  /** Perfis pessoais (rótulo visível + URL https). Viram links no perfil e sameAs no schema Person. */
+  redes?: { rotulo: string; url: string }[];
 }
 
 export interface Avaliacao {

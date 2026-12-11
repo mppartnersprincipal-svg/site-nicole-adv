@@ -60,6 +60,17 @@ export default async function MembroPage({ params }: PageProps<"/quem-somos/[slu
               {m.oab && <p className="mt-3 text-[0.95rem] tracking-wide text-cinza">{m.oab}</p>}
               {m.nucleo && <p className="mt-8 font-display text-[1.5rem] leading-snug text-grafite">{m.nucleo}</p>}
               <p className="mt-6 max-w-2xl text-lead text-cinza">{m.bio}</p>
+              {m.redes && m.redes.length > 0 && (
+                <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[0.95rem]">
+                  {m.redes.map((r) => (
+                    <li key={r.url}>
+                      <a href={r.url} target="_blank" rel="noopener noreferrer me" className="text-bordo-700 underline underline-offset-4">
+                        {r.rotulo}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
               {areas.length > 0 && (
                 <>
                   <p className="eyebrow mb-4 mt-12 text-champanhe-700">Áreas em que atua</p>

@@ -145,6 +145,7 @@ export function schemaPessoa(m: MembroEquipe): JsonLd {
     worksFor: { "@id": ORG_ID },
     ...(m.oab ? { identifier: { "@type": "PropertyValue", propertyID: "OAB", value: m.oab } } : {}),
     knowsAbout: m.areas,
+    ...(m.redes?.length ? { sameAs: m.redes.map((r) => r.url) } : {}),
   };
 }
 
